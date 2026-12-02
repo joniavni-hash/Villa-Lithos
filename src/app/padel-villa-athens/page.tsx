@@ -10,7 +10,7 @@ import { WINTER_STATS } from "@/app/lib/season";
 
 const TITLE = "Private Padel Retreat Villa Near Athens | Villa Lithos";
 const H1 = "A Private Padel Villa Near Athens for 8 to 22 Players";
-const DESC = "Your own floodlit padel court on a private estate 20 minutes from Athens airport: 9 bedrooms for up to 22, heated pool, sauna, gym. Rackets, balls and a coach on request.";
+const DESC = "Your own floodlit padel court on a private estate 20 minutes from Athens airport: 9 bedrooms for up to 22, infinity pool (heated on request), sauna, gym. Rackets, balls and a coach on request.";
 const URL = "https://www.villalithos.com/padel-villa-athens";
 const PUBLISHED = "2026-10-14";
 const MODIFIED = "2026-10-14";
@@ -67,9 +67,9 @@ const RECOVERY = [
   },
   {
     file: "Exterior & Pool.jpg",
-    alt: "Heated infinity pool and terraces of Villa Lithos Porto Rafti with sea views",
-    title: "Heated infinity pool and jacuzzi",
-    text: "Sea views, with the jacuzzi alongside. Cool-down after the afternoon session, recovery before dinner.",
+    alt: "Infinity pool and terraces of Villa Lithos Porto Rafti with sea views",
+    title: "Infinity pool and jacuzzi",
+    text: "Sea views, with the jacuzzi alongside; pool heating on request, arranged in advance. Cool-down after the afternoon session, recovery before dinner.",
   },
   {
     file: "Sports & Activities (4).jpg",
@@ -125,11 +125,11 @@ const FAQ = [
   },
   {
     q: "What is there besides padel?",
-    a: "A heated infinity pool with a jacuzzi, an outdoor barrel sauna with a red-light therapy panel, a private gym pavilion, shaded terraces for mobility work, two living rooms and an attic floor with a large screen. Private chefs, trainers and physiotherapists are arranged by the concierge.",
+    a: "An infinity pool with a jacuzzi (heating on request, arranged in advance), an outdoor barrel sauna with a red-light therapy panel, a private gym pavilion, shaded terraces for mobility work, two living rooms and an attic floor with a large screen. Private chefs, trainers and physiotherapists are arranged by the concierge.",
   },
   {
     q: "Can we play in winter?",
-    a: `Yes. Last winter (${WINTER_STATS.period}) Porto Rafti had ${WINTER_STATS.portoRafti.sunnyDays} days out of ${WINTER_STATS.days} with six hours of sunshine or more and an average daytime high of ${WINTER_STATS.portoRafti.avgHigh}°C. The court is floodlit, and the sauna, the gym and the fireplace lounge carry the rest of the day.`,
+    a: `Yes. Last winter (${WINTER_STATS.period}) Porto Rafti had ${WINTER_STATS.portoRafti.sunnyDays} days out of ${WINTER_STATS.days} with six hours of sunshine or more and an average daytime high of ${WINTER_STATS.portoRafti.avgHigh}°C. The court is floodlit, the sauna, the gym and the fireplace lounge carry the rest of the day, and pool heating is available by prior arrangement.`,
   },
   {
     q: "How do we get there and how do we check dates?",
@@ -214,8 +214,8 @@ export default function Page() {
         <p style={s.kicker}>Padel villa · Porto Rafti, Greece</p>
         <h1 style={s.h1}>{H1}</h1>
         <p style={s.lead}>
-          Villa Lithos is a privately owned estate rented to one group at a time, with its own floodlit padel court, a heated
-          infinity pool, an outdoor sauna and a private gym. Land in Athens, be on court about twenty minutes later, and play
+          Villa Lithos is a privately owned estate rented to one group at a time, with its own floodlit padel court, an infinity pool
+          (heating on request, arranged in advance), an outdoor sauna and a private gym. Land in Athens, be on court about twenty minutes later, and play
           as late as you like.
         </p>
         <div style={s.ctaRow}>
@@ -324,7 +324,7 @@ export default function Page() {
       </div>
 
       <p style={s.updated}>
-        Last updated 14 October 2026. Winter sunshine and temperature figures: Open-Meteo historical data (ERA5), {WINTER_STATS.period}.
+        Last updated 2 December 2026. Winter sunshine and temperature figures: Open-Meteo historical data (ERA5), {WINTER_STATS.period}.
       </p>
     </div>
   );
