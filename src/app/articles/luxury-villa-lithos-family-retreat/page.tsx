@@ -4,7 +4,7 @@ import PageCta from "@/components/PageCta";
 
 const TITLE = "Large Private Villa Near Athens | Villa Lithos";
 const H1 = "Large Private Villa Near Athens: Luxury Estate Rental for Groups at Villa Lithos";
-const DESC = "Rent a large private villa near Athens. Villa Lithos sleeps 22 across 9 bedrooms with heated pool, padel court, and 5,000 m² grounds in Porto Rafti, Attica.";
+const DESC = "Rent a large private villa near Athens. Villa Lithos sleeps 22 across 9 bedrooms with infinity pool (heated on request), padel court, and 5,000 m² grounds in Porto Rafti, Attica.";
 const URL = "https://www.villalithos.com/articles/luxury-villa-lithos-family-retreat";
 const PUBLISHED = "2026-02-24";
 const MODIFIED = "2026-10-01";
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
 };
 
 const photos = [
-  { file: "Exterior & Pool (12).jpg", alt: "Villa Lithos at dusk: the main house, pergola terrace and heated infinity pool of this large private villa near Athens in Porto Rafti" },
+  { file: "Exterior & Pool (12).jpg", alt: "Villa Lithos at dusk: the main house, pergola terrace and infinity pool of this large private villa near Athens in Porto Rafti" },
   { file: "Bedrooms (3).jpg", alt: "One of the nine bedrooms at Villa Lithos Porto Rafti, with doors opening onto the garden" },
   { file: "Living & Dining (9).jpg", alt: "Open-plan dining and living room at Villa Lithos Porto Rafti with glass doors to the pool terrace and sea views" },
   { file: "Sports & Activities (6).jpg", alt: "Floodlit glass-walled private padel court at Villa Lithos Porto Rafti in the evening" },
@@ -144,7 +144,7 @@ export default function Article() {
         A large group estate must deliver amenities that cater to diverse ages, schedules, and interests without requiring daily travel off-property:
       </p>
       <ul style={s.ul}>
-        <li style={s.li}><strong>Heated Infinity Pool:</strong> Positioned above the bay with a jacuzzi alongside, and heated so that swimming stays comfortable through the shoulder season.</li>
+        <li style={s.li}><strong>Infinity Pool:</strong> Positioned above the bay with a jacuzzi alongside; heating is available on request when arranged in advance, so swimming can stay comfortable through the shoulder season.</li>
         <li style={s.li}><strong>Private Floodlit Padel Court:</strong> A full-size, glass-walled private padel court on-site for casual matches, fitness routines, or friendly tournaments; a coach can be booked through the concierge.</li>
         <li style={s.li}><strong>Wellness &amp; Fitness:</strong> A private gym pavilion beside the pool and an outdoor barrel sauna in the garden, designed for daily training, recovery, and quiet relaxation.</li>
         <li style={s.li}><strong>Fast Starlink Connectivity:</strong> Stable high-speed internet across both indoor and outdoor spaces, supporting remote work, streaming, and group presentations.</li>
