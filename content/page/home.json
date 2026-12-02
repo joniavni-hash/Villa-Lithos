@@ -2,7 +2,7 @@
   "hero": {
     "kicker": "9 BEDROOMS · 22 GUESTS · 20 MINUTES FROM ATHENS AIRPORT",
     "title": "Villa Lithos Greece",
-    "subtitle": "A 9-bedroom, 800 m² luxury villa on a 5,000 m² private estate in Porto Rafti, Greece, with a heated infinity pool, padel court, sauna, and elevator, 16 km from Athens International Airport.",
+    "subtitle": "A 9-bedroom, 800 m² luxury villa on a 5,000 m² private estate in Porto Rafti, Greece, with an infinity pool (heated on request), padel court, sauna, and elevator, 16 km from Athens International Airport.",
     "image": "/img/hero.webp"
   },
   "marquee": {
@@ -14,7 +14,7 @@
     "tagline": "A 9-bedroom luxury retreat on the Athenian Riviera with room for 22 guests and amenities rare in Greece, padel court, outdoor sauna, and a private elevator across four floors.",
     "bodyParagraphs": [
       "Villa Lithos Porto Rafti is a 9-bedroom, 800 m² luxury villa set on a 5,000 m² private estate in Porto Rafti, Attica, Greece, 16 km from Athens International Airport. The villa sleeps up to 22 guests across nine bedrooms and 8.5 bathrooms, with two living rooms and generous outdoor space designed for families, multi-generational groups, and corporate retreats.",
-      "Inside the gates, guests have exclusive use of a heated infinity pool with panoramic sea views, an outdoor sauna, a jacuzzi, a private padel court, a fully equipped gym, two living rooms, and a private elevator that connects all four floors. Goldenberg Luxe manages the property and the concierge team is on call throughout the stay."
+      "Inside the gates, guests have exclusive use of an infinity pool with panoramic sea views that can be heated on request when arranged in advance, an outdoor sauna, a jacuzzi, a private padel court, a fully equipped gym, two living rooms, and a private elevator that connects all four floors. Goldenberg Luxe manages the property and the concierge team is on call throughout the stay."
     ],
     "stats": [
       {
@@ -67,7 +67,7 @@
     "sectionTitle": "Amenities",
     "items": [
       {
-        "name": "Heated Pool",
+        "name": "Infinity Pool (heating on request)",
         "image": "/img/gallery/Exterior & Pool (9).jpg"
       },
       {

@@ -10,7 +10,7 @@ type Props = {
 
 const DEFAULT_PARAGRAPHS = [
   "Villa Lithos Porto Rafti is a 9-bedroom, 800 m² luxury villa set on a 5,000 m² private estate in Porto Rafti, Attica, Greece, 16 km from Athens International Airport. The villa sleeps up to 22 guests across nine bedrooms and 8.5 bathrooms, with two living rooms and generous outdoor space designed for families, multi-generational groups and corporate retreats.",
-  "Inside the gates, guests have exclusive use of a heated infinity pool with panoramic sea views, an outdoor sauna, a jacuzzi, a private padel court, a fully equipped gym, two living rooms and a private elevator that connects all four floors. Goldenberg Luxe manages the property and the concierge team is on call throughout the stay.",
+  "Inside the gates, guests have exclusive use of an infinity pool with panoramic sea views that can be heated on request when arranged in advance, an outdoor sauna, a jacuzzi, a private padel court, a fully equipped gym, two living rooms and a private elevator that connects all four floors. Goldenberg Luxe manages the property and the concierge team is on call throughout the stay.",
   "The contemporary interiors blend modern design with warm Mediterranean touches. Two spacious living rooms, on the ground floor and lower level, provide versatile spaces for relaxation, conversation or quiet moments. The designer kitchen is fully equipped with premium appliances and a walk-in pantry; a private chef can be arranged on request through the concierge team.",
 ];
 

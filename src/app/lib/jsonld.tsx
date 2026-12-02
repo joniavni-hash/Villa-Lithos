@@ -17,7 +17,7 @@ function JsonLd<T extends object>({ data }: JsonLdProps<T>) {
 
 // Canonical Definition Lead used across all schemas
 const DEFINITION_LEAD =
-  "Villa Lithos Porto Rafti is a 9-bedroom, 800 m² luxury villa in Porto Rafti, Attica, Greece, located 16 km (a 20-minute drive) from Athens International Airport. The property sleeps 22 guests across nine bedrooms and 8.5 bathrooms on a 5,000 m² private estate, with a heated infinity pool, outdoor sauna, jacuzzi, padel court, private gym, and elevator. It is managed by Goldenberg Luxe and is bookable on Booking.com, Airbnb, and direct.";
+  "Villa Lithos Porto Rafti is a 9-bedroom, 800 m² luxury villa in Porto Rafti, Attica, Greece, located 16 km (a 20-minute drive) from Athens International Airport. The property sleeps 22 guests across nine bedrooms and 8.5 bathrooms on a 5,000 m² private estate, with an infinity pool (heating on request, arranged in advance), outdoor sauna, jacuzzi, padel court, private gym, and elevator. It is managed by Goldenberg Luxe and is bookable on Booking.com, Airbnb, and direct.";
 
 // Google Business Profile (Maps place) for "Villa Lithos", Vravronos 70, Porto Rafti
 const GOOGLE_MAPS_PLACE = "https://www.google.com/maps?cid=13572198104547090834";
@@ -135,7 +135,7 @@ export function VacationRentalJsonLd() {
       longitude: "24.0224",
     },
     amenityFeature: [
-      { "@type": "LocationFeatureSpecification", name: "Heated Infinity Pool", value: true },
+      { "@type": "LocationFeatureSpecification", name: "Infinity pool (heating on request, arranged in advance)", value: true },
       { "@type": "LocationFeatureSpecification", name: "Jacuzzi", value: true },
       { "@type": "LocationFeatureSpecification", name: "Outdoor Sauna", value: true },
       { "@type": "LocationFeatureSpecification", name: "Padel Court", value: true },
@@ -175,8 +175,8 @@ export function VacationRentalJsonLd() {
       {
         "@type": "SportsActivityLocation",
         "@id": siteUrl("/#pool"),
-        name: "Heated infinity pool at Villa Lithos Porto Rafti",
-        description: "Heated infinity pool with sea views and a jacuzzi alongside, usable in the shoulder season, with a pergola-shaded stone terrace beside it for mat work and outdoor training.",
+        name: "Infinity pool at Villa Lithos Porto Rafti",
+        description: "Infinity pool with sea views and a jacuzzi alongside; heating is available on request when arranged in advance, so it is usable in the shoulder season; with a pergola-shaded stone terrace beside it for mat work and outdoor training.",
         sport: "Swimming",
         image: siteUrl("/img/gallery/Exterior%20%26%20Pool%20(15).jpg"),
         isAccessibleForFree: false,
@@ -213,7 +213,7 @@ export function ServicesJsonLd() {
         name: "Corporate retreats and leadership offsites at Villa Lithos Porto Rafti",
         serviceType: "Corporate retreat venue",
         description:
-          "Private-estate venue for company retreats, leadership offsites and working weeks for teams of 10 to 22, on weekday blocks from October to May. Nine bedrooms, two living rooms, attic workshop spaces, heated infinity pool, padel court, gym and sauna, 16 km from Athens International Airport. Private chef, transfers and presentation equipment arranged by the concierge team. Proposals on request.",
+          "Private-estate venue for company retreats, leadership offsites and working weeks for teams of 10 to 22, on weekday blocks from October to May. Nine bedrooms, two living rooms, attic workshop spaces, infinity pool (heating on request, arranged in advance), padel court, gym and sauna, 16 km from Athens International Airport. Private chef, transfers and presentation equipment arranged by the concierge team. Proposals on request.",
         url: siteUrl("/corporate-retreats"),
         provider: { "@id": siteUrl("/#org") },
         areaServed: { "@type": "AdministrativeArea", name: "Attica, Greece" },

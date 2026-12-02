@@ -71,9 +71,9 @@ const facilities = [
     use: "Strength sessions for 4 to 6 at a time; doors open for indoor-outdoor circuits",
   },
   {
-    facility: "Heated infinity pool",
+    facility: "Infinity pool",
     spec: [
-      "Sea views, jacuzzi alongside, heated for the shoulder season",
+      "Sea views, jacuzzi alongside, heating on request for the shoulder season (arranged in advance)",
       SPEC.poolLengthM && SPEC.poolWidthM ? `${SPEC.poolLengthM} × ${SPEC.poolWidthM} m` : null,
     ].filter(Boolean).join(". "),
     use: "Swim sessions, recovery, cold-to-warm contrast with the sauna",
@@ -112,20 +112,20 @@ const facilities = [
 
 const facilityPhotos = [
   { file: "Sports & Activities (4).jpg", alt: "Private gym pavilion at Villa Lithos Porto Rafti with cable machine, bench and folding doors open to the lawn and pool" },
-  { file: "Exterior & Pool (15).jpg", alt: "Pergola-shaded training deck beside the heated infinity pool at Villa Lithos Porto Rafti at dusk" },
-  { file: "Exterior & Pool.jpg", alt: "Heated infinity pool and terraces of Villa Lithos Porto Rafti with sea views" },
+  { file: "Exterior & Pool (15).jpg", alt: "Pergola-shaded training deck beside the infinity pool at Villa Lithos Porto Rafti at dusk" },
+  { file: "Exterior & Pool.jpg", alt: "Infinity pool and terraces of Villa Lithos Porto Rafti with sea views" },
   { file: "Sports & Activities (6).jpg", alt: "Floodlit glass-walled padel court at Villa Lithos Porto Rafti in the evening" },
 ];
 const img = (file: string) => `/img/gallery/${encodeURIComponent(file)}`;
 
 const faqs: { q: string; a: string; more?: { href: string; label: string } }[] = [
-  { q: "Can Villa Lithos host a fitness retreat in Greece?", a: "Yes. The estate has a private gym pavilion, a heated infinity pool, a full-size floodlit padel court, an outdoor sauna and shaded terraces for mat work, all for the exclusive use of one group of up to 22. Trainers, yoga teachers and therapists are arranged and quoted by the concierge team." },
+  { q: "Can Villa Lithos host a fitness retreat in Greece?", a: "Yes. The estate has a private gym pavilion, an infinity pool (heating on request, arranged in advance), a full-size floodlit padel court, an outdoor sauna and shaded terraces for mat work, all for the exclusive use of one group of up to 22. Trainers, yoga teachers and therapists are arranged and quoted by the concierge team." },
   { q: "How far is the venue from Athens airport?", a: "16 km, about 20 minutes by car. Groups can land in the morning and train the same afternoon, with no ferry or domestic flight." },
   { q: "How many people can a retreat host?", a: "Up to 22 guests across nine bedrooms. Eight to nine people if everyone needs a private room; most retreats run between 10 and 16." },
   { q: "Is catering for athletic or dietary programmes available?", a: "Yes. Private chefs are arranged by the concierge, from single meals to full board, with plant-forward, high-protein, kosher and other dietary briefs on request. Catering is quoted separately by group size and menu." },
   { q: "Are the facilities shared with other guests?", a: "No. The whole estate, including the pool, gym, padel court and sauna, is rented to one group at a time." },
   { q: "When is the venue available for retreats?", a: "Weekday blocks from October to May are the natural fit and the coast stays mild for most of that period. Summer dates compete with holiday bookings. Rates are quoted on request." },
-  { q: "What is the difference between a fitness holiday and a fitness retreat, and how does it work at the villa?", a: "A fitness holiday in Greece is usually a self-directed stay where the group trains when it wants; a fitness retreat follows a programme led by a trainer or facilitator. Villa Lithos works for both: the private gym pavilion, the shaded training deck, the heated infinity pool and the floodlit padel court are on the estate for the exclusive use of your group, and a trainer, yoga teacher or physiotherapist can be arranged through the concierge team when you want a led programme.", more: { href: "/wellness-retreat-villa-greece", label: "See the wellness retreat villa page for the retreat formats and how booking works" } },
+  { q: "What is the difference between a fitness holiday and a fitness retreat, and how does it work at the villa?", a: "A fitness holiday in Greece is usually a self-directed stay where the group trains when it wants; a fitness retreat follows a programme led by a trainer or facilitator. Villa Lithos works for both: the private gym pavilion, the shaded training deck, the infinity pool (heating on request, arranged in advance) and the floodlit padel court are on the estate for the exclusive use of your group, and a trainer, yoga teacher or physiotherapist can be arranged through the concierge team when you want a led programme.", more: { href: "/wellness-retreat-villa-greece", label: "See the wellness retreat villa page for the retreat formats and how booking works" } },
 ];
 
 const faqJsonLd = {
@@ -188,7 +188,7 @@ export default function Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
       <h1 style={s.h1}>{H1}</h1>
-      <span style={s.meta}>Last updated: November 2026 · 13 minute read · Villa Lithos Porto Rafti</span>
+      <span style={s.meta}>Last updated: December 2026 · 13 minute read · Villa Lithos Porto Rafti</span>
 
       <p style={s.intro}>
         The Greek wellness travel category has grown rapidly since 2022, and fitness retreats have grown with it. Mainland Greece, particularly the Athens Riviera and East Attica, has emerged as an alternative to the established island spa resorts for both. This guide compares the two practical formats, dedicated wellness resorts and private villas with full training and wellness amenities, identifies when each is the right choice for a group, a family, or a corporate retreat, and sets out the <a href="#fitness-facilities" style={{ color: "#7a8c6e" }}>exact fitness facilities</a> a facilitator can plan around at Villa Lithos Porto Rafti. If you are looking for the venue itself, see our <Link href="/wellness-retreat-villa-greece" style={{ color: "#7a8c6e" }}>luxury wellness retreat villa in Greece</Link>, one of the few wellness villas in Greece built for a whole group; padel groups have their own <Link href="/padel-villa-athens" style={{ color: "#7a8c6e" }}>padel villa near Athens</Link> page, and organisers of <Link href="/plan-a-group-stay" style={{ color: "#7a8c6e" }}>group retreats in Greece</Link> for 10 to 22 can see who sleeps where on the room-by-room planning page.
@@ -235,7 +235,7 @@ export default function Page() {
         <li style={s.li}><strong>Dedicated yoga or movement space.</strong> Either a covered outdoor terrace large enough for 12 mats, or an interior room with sprung flooring.</li>
         <li style={s.li}><strong>Sauna and steam.</strong> Outdoor sauna is preferable for the Greek climate. Steam room is a plus.</li>
         <li style={s.li}><strong>Gym with strength and cardio.</strong> Free weights, kettlebells, cable machine, treadmill, rower. Minimum standard for serious users.</li>
-        <li style={s.li}><strong>Pool with adequate length.</strong> A pool of at least 12 metres allows lap swimming. Heated for shoulder season.</li>
+        <li style={s.li}><strong>Pool with adequate length.</strong> A pool of at least 12 metres allows lap swimming. Heating for the shoulder season, where offered, is usually arranged in advance.</li>
         <li style={s.li}><strong>Padel court or tennis court.</strong> An optional but increasingly expected amenity for active retreats.</li>
         <li style={s.li}><strong>Designer kitchen with walk-in pantry.</strong> Required for in-villa healthy catering and private chef setups.</li>
         <li style={s.li}><strong>Quiet exterior soundscape.</strong> Critical for meditation, yoga, and rest. Beach roads, party scenes, or proximity to nightlife districts disqualify a villa.</li>
@@ -261,7 +261,7 @@ export default function Page() {
           <tr>
             <td style={s.td}>Porto Rafti, East Attica</td>
             <td style={s.td}>up to 22</td>
-            <td style={s.td}>Heated infinity pool, sauna, gym, padel, two living rooms (Villa Lithos)</td>
+            <td style={s.td}>Infinity pool (heating on request, arranged in advance), sauna, gym, padel, two living rooms (Villa Lithos)</td>
             <td style={s.td}>~20 min</td>
           </tr>
           <tr>
@@ -342,7 +342,7 @@ export default function Page() {
 
       <h2 style={s.h2}>Villa Lithos, Specifically</h2>
       <p style={s.p}>
-        Villa Lithos Porto Rafti is one of the only mainland Greek villas that ships with the full wellness amenity stack as standard. The infinity pool is heated. The outdoor sauna is built-in. The gym is a separate pavilion beside the pool with cardio and resistance equipment. The padel court is a full-size singles or doubles court. The kitchen pantry supports a chef catering for 22 guests. Two living rooms allow simultaneous workshop sessions and rest, important for groups where not everyone wants to be in the same activity at the same time.
+        Villa Lithos Porto Rafti is one of the only mainland Greek villas that ships with the full wellness amenity stack as standard. The infinity pool can be heated on request when arranged in advance. The outdoor sauna is built-in. The gym is a separate pavilion beside the pool with cardio and resistance equipment. The padel court is a full-size singles or doubles court. The kitchen pantry supports a chef catering for 22 guests. Two living rooms allow simultaneous workshop sessions and rest, important for groups where not everyone wants to be in the same activity at the same time.
       </p>
       <p style={s.p}>
         The villa concierge team has standing relationships with Athens-based yoga instructors, massage therapists, and a small panel of private chefs trained in healthy and dietary-restricted catering. Retreat planning typically begins six to eight weeks before arrival, with the lead facilitator finalised first and the supporting practitioners booked based on the group's interests.
@@ -413,11 +413,11 @@ export default function Page() {
 
       <div style={s.ctaBox}>
         <h2 style={s.ctaHeading}>A Fitness and Wellness Retreat Venue for Up to 22 Guests</h2>
-        <p style={s.ctaText}>Heated infinity pool, outdoor sauna, private gym, floodlit padel court, designer kitchen, two living rooms, 20 minutes from Athens airport. Concierge arranges trainers, yoga, breathwork, massage, and chef catering tailored to your group. See the <Link href="/wellness-retreat-villa-greece" style={{ color: "#7a8c6e" }}>wellness retreat villa</Link> page, or the <Link href="/corporate-retreats" style={{ color: "#7a8c6e" }}>corporate retreat venue</Link> page for team offsites.</p>
+        <p style={s.ctaText}>Infinity pool (heating on request, arranged in advance), outdoor sauna, private gym, floodlit padel court, designer kitchen, two living rooms, 20 minutes from Athens airport. Concierge arranges trainers, yoga, breathwork, massage, and chef catering tailored to your group. See the <Link href="/wellness-retreat-villa-greece" style={{ color: "#7a8c6e" }}>wellness retreat villa</Link> page, or the <Link href="/corporate-retreats" style={{ color: "#7a8c6e" }}>corporate retreat venue</Link> page for team offsites.</p>
         <PageCta path="/articles/wellness-retreats-greece-mainland" style={s.cta} whatsappLabel="Ask about a retreat on WhatsApp" whatsappText="Hi, I'm organizing a retreat and would like to ask about availability at Villa Lithos." />
       </div>
 
-      <p style={s.updated}>Last updated: 11 November 2026. All external sources opened in a new tab with rel=&quot;nofollow noopener&quot;.</p>
+      <p style={s.updated}>Last updated: 2 December 2026. All external sources opened in a new tab with rel=&quot;nofollow noopener&quot;.</p>
 
       <Link href="/articles" style={s.back}>&larr; Back to Articles</Link>
     </article>

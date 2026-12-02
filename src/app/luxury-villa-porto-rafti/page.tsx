@@ -5,7 +5,7 @@ import PageCta from "@/components/PageCta";
 
 const TITLE = "Luxury Villa Rental Porto Rafti | Large Private Estate Near Athens";
 const H1 = "Luxury Villa Rental in Porto Rafti, Greece: A 9-Bedroom Private Estate Near Athens";
-const DESC = "Luxury villa rental in Porto Rafti, Attica: a 9-bedroom private estate for 22 guests, 16 km from Athens airport, with heated infinity pool, padel court, sauna and elevator.";
+const DESC = "Luxury villa rental in Porto Rafti, Attica: a 9-bedroom private estate for 22 guests, 16 km from Athens airport, with infinity pool (heated on request), padel court, sauna and elevator.";
 const URL = "https://www.villalithos.com/luxury-villa-porto-rafti";
 const PUBLISHED = "2026-05-11";
 const MODIFIED = "2026-09-29";
@@ -77,7 +77,7 @@ export default function Page() {
       <span style={s.meta}>Last updated: September 2026 · 12 minute read · Villa Lithos Porto Rafti</span>
 
       <p style={s.intro}>
-        <strong>Villa Lithos Porto Rafti</strong> is a 9-bedroom, 800 m² luxury villa rental on a 5,000 m² private estate in Porto Rafti, Attica, Greece, located 16 km from Athens International Airport (a 20-minute drive). The property sleeps 22 guests across nine bedrooms and 8.5 bathrooms, with a heated infinity pool, outdoor sauna, jacuzzi, padel court, private gym, and elevator. It is the largest private villa near Athens available for whole-estate rental in the Porto Rafti area, bookable on Booking.com, Airbnb, and direct, and it doubles as a <Link href="/articles/wellness-retreats-greece-mainland" style={{ color: "#7a8c6e" }}>fitness and wellness retreat venue</Link> and a <Link href="/corporate-retreats" style={{ color: "#7a8c6e" }}>corporate retreat venue near Athens</Link>.
+        <strong>Villa Lithos Porto Rafti</strong> is a 9-bedroom, 800 m² luxury villa rental on a 5,000 m² private estate in Porto Rafti, Attica, Greece, located 16 km from Athens International Airport (a 20-minute drive). The property sleeps 22 guests across nine bedrooms and 8.5 bathrooms, with an infinity pool (heating on request, arranged in advance), outdoor sauna, jacuzzi, padel court, private gym, and elevator. It is the largest private villa near Athens available for whole-estate rental in the Porto Rafti area, bookable on Booking.com, Airbnb, and direct, and it doubles as a <Link href="/articles/wellness-retreats-greece-mainland" style={{ color: "#7a8c6e" }}>fitness and wellness retreat venue</Link> and a <Link href="/corporate-retreats" style={{ color: "#7a8c6e" }}>corporate retreat venue near Athens</Link>.
       </p>
 
       <StayWithUs
@@ -158,7 +158,7 @@ export default function Page() {
 
       <h3 style={s.h3}>The amenities, in detail</h3>
       <ul style={s.ul}>
-        <li style={s.li}><strong>Heated infinity pool</strong> with panoramic sea views, sized for adult swimmers</li>
+        <li style={s.li}><strong>Infinity pool</strong> with panoramic sea views, sized for adult swimmers (heating on request, arranged in advance)</li>
         <li style={s.li}><strong>Jacuzzi</strong> on the upper terrace</li>
         <li style={s.li}><strong>Outdoor sauna</strong>, rare for villa rentals in this region</li>
         <li style={s.li}><strong>Padel court</strong>, full size, equipment provided. Padel is a rapidly growing racquet sport in Greece</li>

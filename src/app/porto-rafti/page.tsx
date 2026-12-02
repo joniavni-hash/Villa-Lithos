@@ -245,7 +245,7 @@ export default function Page() {
         Most of what the booking platforms list for Porto Rafti is private holiday homes and villas rather than hotels, which suits families and groups who want a kitchen, outdoor space and room to spread out. For a large group, the practical questions are capacity, how far the house is from the beach and the airport, and what is on site when the group is not at the beach.
       </p>
       <p style={s.p}>
-        <strong>Villa Lithos Porto Rafti</strong> is a 9-bedroom private estate for up to 22 guests, on a 5,000 m² walled plot above the bay, 16 km from Athens International Airport and 1.5 km from Avlaki beach. It has a heated infinity pool, jacuzzi, outdoor sauna, private padel court, gym and an elevator across its four floors, and is used by multi-generational families, groups of friends and company retreats.
+        <strong>Villa Lithos Porto Rafti</strong> is a 9-bedroom private estate for up to 22 guests, on a 5,000 m² walled plot above the bay, 16 km from Athens International Airport and 1.5 km from Avlaki beach. It has an infinity pool (heating on request, arranged in advance), jacuzzi, outdoor sauna, private padel court, gym and an elevator across its four floors, and is used by multi-generational families, groups of friends and company retreats.
       </p>
       <ul style={s.ul}>
         <li style={s.li}><Link href="/luxury-villa-porto-rafti" style={s.link}>Luxury villa rental in Porto Rafti: the estate in detail</Link></li>

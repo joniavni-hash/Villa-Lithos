@@ -67,7 +67,7 @@ const articles = [
   {
     slug: "luxury-villa-lithos-family-retreat",
     title: "Large Private Villa Near Athens: Luxury Estate Rental for Groups at Villa Lithos",
-    excerpt: "A 9-bedroom private estate for up to 22 guests on 5,000 m² in Porto Rafti, 20 minutes from Athens airport: heated pool, padel court, gym and sauna for multi-generational families, offsites and retreats.",
+    excerpt: "A 9-bedroom private estate for up to 22 guests on 5,000 m² in Porto Rafti, 20 minutes from Athens airport: infinity pool (heated on request), padel court, gym and sauna for multi-generational families, offsites and retreats.",
     date: "2026-10-01",
     readTime: "6 min read",
     category: "Large Groups",
