@@ -10,7 +10,7 @@ import { WINTER_STATS } from "@/app/lib/season";
 
 const TITLE = "Wellness Villas in Greece: Luxury Wellness Retreat Villa near Athens | Villa Lithos";
 const H1 = "Wellness Villas in Greece: A Private Luxury Wellness Retreat Villa, 20 Minutes from Athens Airport";
-const DESC = "A wellness villa in Greece for one group at a time: 9 bedrooms for up to 22, heated infinity pool, barrel sauna, private gym, padel court and yoga deck, 20 min from Athens airport.";
+const DESC = "A wellness villa in Greece for one group at a time: 9 bedrooms for up to 22, infinity pool (heated on request), barrel sauna, private gym, padel court and yoga deck, 20 min from Athens airport.";
 const URL = "https://www.villalithos.com/wellness-retreat-villa-greece";
 const PUBLISHED = "2026-10-10";
 const MODIFIED = "2026-11-11";
@@ -67,15 +67,15 @@ const SPACES = [
   },
   {
     file: "Exterior & Pool (15).jpg",
-    alt: "Pergola-shaded stone training deck beside the heated infinity pool at Villa Lithos at dusk",
+    alt: "Pergola-shaded stone training deck beside the infinity pool at Villa Lithos at dusk",
     title: "Shaded training deck",
     text: "Pergola-shaded stone terrace beside the pool for yoga, mobility and mat work, plus the upper terrace for sunrise sessions.",
   },
   {
     file: "Exterior & Pool.jpg",
-    alt: "Heated infinity pool and terraces of Villa Lithos Porto Rafti with sea views",
-    title: "Heated infinity pool and jacuzzi",
-    text: "Sea views, with the jacuzzi alongside. Swim sessions, recovery and the end of the day.",
+    alt: "Infinity pool and terraces of Villa Lithos Porto Rafti with sea views",
+    title: "Infinity pool and jacuzzi",
+    text: "Sea views, with the jacuzzi alongside; pool heating on request, arranged in advance. Swim sessions, recovery and the end of the day.",
   },
   {
     file: "Sports & Activities (6).jpg",
@@ -121,7 +121,7 @@ const COMPARE = [
 const FAQ = [
   {
     q: "Is Villa Lithos a wellness resort?",
-    a: "No. It is a privately owned villa rented to one group at a time, with the facilities a wellness programme needs on the estate: heated infinity pool, jacuzzi, outdoor barrel sauna with a red-light therapy panel, private gym pavilion, floodlit padel court and shaded terraces for mat work. Your facilitator runs the programme; the concierge arranges whatever else you need.",
+    a: "No. It is a privately owned villa rented to one group at a time, with the facilities a wellness programme needs on the estate: infinity pool (heating on request, arranged in advance), jacuzzi, outdoor barrel sauna with a red-light therapy panel, private gym pavilion, floodlit padel court and shaded terraces for mat work. Your facilitator runs the programme; the concierge arranges whatever else you need.",
   },
   {
     q: "How many people can a wellness retreat host?",
@@ -133,7 +133,7 @@ const FAQ = [
   },
   {
     q: "Can we hold a wellness retreat in winter?",
-    a: `Yes. From October to March the sauna, the gym and the fireplace lounge carry the programme. Last winter (${WINTER_STATS.period}) Porto Rafti had ${WINTER_STATS.portoRafti.sunnyDays} days out of ${WINTER_STATS.days} with six hours of sunshine or more, and an average daytime high of ${WINTER_STATS.portoRafti.avgHigh}°C.`,
+    a: `Yes. From October to March the sauna, the gym and the fireplace lounge carry the programme, and pool heating is available by prior arrangement. Last winter (${WINTER_STATS.period}) Porto Rafti had ${WINTER_STATS.portoRafti.sunnyDays} days out of ${WINTER_STATS.days} with six hours of sunshine or more, and an average daytime high of ${WINTER_STATS.portoRafti.avgHigh}°C.`,
   },
   {
     q: "How do guests get there?",
@@ -231,7 +231,7 @@ export default function Page() {
       </section>
 
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={img("Exterior & Pool (15).jpg")} alt="Shaded training deck beside the heated infinity pool at Villa Lithos Porto Rafti at dusk" style={s.hero} fetchPriority="high" />
+      <img src={img("Exterior & Pool (15).jpg")} alt="Shaded training deck beside the infinity pool at Villa Lithos Porto Rafti at dusk" style={s.hero} fetchPriority="high" />
 
       <ul style={s.facts}>
         {FACTS.map((f) => (
@@ -325,7 +325,7 @@ export default function Page() {
       </div>
 
       <p style={s.updated}>
-        Last updated 11 November 2026. Winter sunshine and temperature figures: Open-Meteo historical data (ERA5), {WINTER_STATS.period}.
+        Last updated 2 December 2026. Winter sunshine and temperature figures: Open-Meteo historical data (ERA5), {WINTER_STATS.period}.
       </p>
     </div>
   );
