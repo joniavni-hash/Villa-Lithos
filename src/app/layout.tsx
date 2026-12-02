@@ -49,7 +49,7 @@ export const metadata: Metadata = {
           canonical: canonicalOf("/"),
           languages: {
                   "en-US": "/",
-                  "el-GR": "/el",
+                  "x-default": "/",
           },
     },
 
