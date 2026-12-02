@@ -7,7 +7,7 @@ import { createPortal } from "react-dom";
 type Item = { src: string; alt: string; caption: string; span?: "w2" | "h2" | "w2h2" };
 
 const ITEMS: Item[] = [
-  { src: "/img/gallery/Exterior%20%26%20Pool%20(12).jpg", alt: "Villa Lithos at dusk with the heated pool lit", caption: "Pool at dusk", span: "w2h2" },
+  { src: "/img/gallery/Exterior%20%26%20Pool%20(12).jpg", alt: "Villa Lithos at dusk with the infinity pool lit", caption: "Pool at dusk", span: "w2h2" },
   { src: "/img/gallery/Living%20%26%20Dining%20(6).jpg", alt: "Living room with stone fireplace wall and wooden ceiling", caption: "Living room" },
   { src: "/img/gallery/Bedrooms%20(3).jpg", alt: "Bedroom with garden access", caption: "Bedroom" },
   { src: "/img/gallery/Exterior%20%26%20Pool%20(15).jpg", alt: "Pergola dining terrace beside the pool at sunset", caption: "Pergola terrace", span: "w2" },

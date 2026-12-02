@@ -37,7 +37,7 @@ const AMENITY_IMAGES: string[] = [
 ];
 
 const DEFAULT_NAMES = [
-    "Heated Pool", "Jacuzzi", "Sea View", "Mountain View", "Outdoor Sauna",
+    "Infinity Pool (heating on request)", "Jacuzzi", "Sea View", "Mountain View", "Outdoor Sauna",
     "Padel Court", "Gym", "Elevator", "Design Kitchen", "Workspace",
 ];
 
