@@ -194,7 +194,7 @@ export default function Page() {
           <tr><td style={s.td}>Capacity at the top of the range</td><td style={s.td}>22 guests in nine bedrooms on one estate, one kitchen, one dining table</td><td style={s.td}>Usually 14 to 18 in one house; larger groups split across two properties</td></tr>
           <tr><td style={s.td}>Estate privacy</td><td style={s.td}>5,000 m² walled and gated estate, pool, padel court, gym and sauna used by one group only</td><td style={s.td}>Varies; many large island villas share access roads or beaches with neighbours</td></tr>
           <tr><td style={s.td}>Ferry and inter-island costs</td><td style={s.td}>None; island day trips from Rafina are optional</td><td style={s.td}>Ferry or flight tickets for the whole group each way, plus port transfers</td></tr>
-          <tr><td style={s.td}>Shoulder season (October to May)</td><td style={s.td}>Mild coast, heated pool, everything open year round, 40 minutes from Athens for rainy-day plans</td><td style={s.td}>Many restaurants, shops and services close; ferries run less often</td></tr>
+          <tr><td style={s.td}>Shoulder season (October to May)</td><td style={s.td}>Mild coast, pool heating on request (arranged in advance), everything open year round, 40 minutes from Athens for rainy-day plans</td><td style={s.td}>Many restaurants, shops and services close; ferries run less often</td></tr>
         </tbody>
       </table>
       <p style={s.source}>
