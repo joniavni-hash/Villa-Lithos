@@ -86,7 +86,7 @@ export default function VillaIntroSection({ data, amenitiesData, bookingUrl }: {
   const title = data?.title || "Villa Lithos";
   const tagline = data?.tagline || "A 9-bedroom luxury retreat with space to unwind and room for memorable gatherings";
   const bodyParagraphs = data?.bodyParagraphs?.filter(Boolean) as string[] || [
-    "Villa Lithos is a stunning 800m² luxury villa set on a 5000m² private estate in Porto Rafti, Attica. Designed for up to 22 guests, this exclusive property features nine bedrooms, ten bathrooms, and generous spaces for families, groups of friends, or corporate retreats.",
+    "Villa Lithos is a stunning 800m\\u00b2 luxury villa set on a 5000m\\u00b2 private estate in Porto Rafti, Attica. Designed for up to 22 guests, this exclusive property features nine bedrooms, ten bathrooms, and generous spaces for families, groups of friends, or corporate retreats.",
     "Enjoy the infinity pool with panoramic sea views, heated on request when arranged in advance, unwind in the jacuzzi, rejuvenate in the outdoor sauna, or challenge friends on the padel court. The villa also offers a fully equipped gym, private elevator, dual lounges, and secure parking.",
   ];
   const stats = data?.stats || DEFAULT_STATS;
