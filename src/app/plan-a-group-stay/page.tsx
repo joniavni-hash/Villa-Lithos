@@ -97,7 +97,7 @@ const SPEC = [
   { k: "Levels", v: "Four levels with an elevator to all of them; the Grand Master Suite is on the step-free entrance level" },
   { k: "Living spaces", v: "Two living rooms on separate levels, the attic floor with a large screen and blackout curtains, an alfresco dining terrace and one dining table for the whole group" },
   { k: "Kitchen", v: "Designer kitchen with walk-in pantry, equipped for a private chef and large groups; the apartment has a second kitchen" },
-  { k: "Outdoors", v: "Heated infinity pool, jacuzzi, outdoor sauna, private floodlit padel court, gym pavilion, shaded deck, BBQ area, 5,000 m² walled estate with parking inside the gate" },
+  { k: "Outdoors", v: "Infinity pool (heating on request, arranged in advance), jacuzzi, outdoor sauna, private floodlit padel court, gym pavilion, shaded deck, BBQ area, 5,000 m² walled estate with parking inside the gate" },
   { k: "Internet and climate", v: "Starlink internet with WiFi and air conditioning throughout the house" },
   { k: "Catering", v: "Private chef from a single dinner to full board; kosher and other dietary requirements on advance request" },
   { k: "Location", v: "Porto Rafti, East Attica: 16 km (about 20 minutes) from Athens International Airport, 1.5 km from Avlaki beach, about 20 minutes from Rafina port, 37 km from the Acropolis" },
