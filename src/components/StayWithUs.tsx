@@ -62,7 +62,7 @@ export default function StayWithUs({
       <p style={s.kicker}>{kicker}</p>
       <p style={s.text}>
         {lead}{" "}
-        <strong>Villa Lithos</strong> is a privately owned 9-bedroom estate for up to 22 guests, 20 minutes from Athens airport, with a heated infinity pool, sauna, gym and padel court.
+        <strong>Villa Lithos</strong> is a privately owned 9-bedroom estate for up to 22 guests, 20 minutes from Athens airport, with an infinity pool (heating on request, arranged in advance), sauna, gym and padel court.
       </p>
       <div style={s.row}>
         <a href={whatsappUrl(whatsappText)} target="_blank" rel="noopener" style={s.primary}>Ask about your dates on WhatsApp</a>

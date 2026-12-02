@@ -21,7 +21,7 @@ const ITEMS = [
     img: "/img/gallery/Exterior%20%26%20Pool%20(11).jpg",
     alt: "Infinity pool edge with a sunbed and the Attica hills behind",
     title: "The pool above the hills",
-    text: "Heated, infinity-edge and private, with a jacuzzi beside it. Most days start and end here.",
+    text: "Infinity-edge and private, with a jacuzzi beside it, and heated on request when arranged in advance. Most days start and end here.",
   },
 ];
 

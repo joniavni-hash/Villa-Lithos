@@ -22,7 +22,7 @@ import "./winter.css";
 export const revalidate = 86400;
 
 const HOME_TITLE = "Villa Lithos Porto Rafti | Luxury 9-Bedroom Villa Near Athens";
-const HOME_DESC = "Experience Villa Lithos in Greece: an exclusive 9-bedroom luxury estate in Porto Rafti for 22 guests with heated pool, padel court, gym, and sea views.";
+const HOME_DESC = "Experience Villa Lithos in Greece: an exclusive 9-bedroom luxury estate in Porto Rafti for 22 guests with infinity pool (heated on request), padel court, gym, and sea views.";
 
 export const metadata: Metadata = {
   title: { absolute: HOME_TITLE },
