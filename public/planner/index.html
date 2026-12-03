@@ -418,7 +418,7 @@ footer .fb{font-family:"Italiana",Georgia,serif;font-size:22px;letter-spacing:.0
         <div class="eyebrow">A look around</div>
         <h2>Beyond the bedrooms</h2>
       </div>
-      <p class="muted small">Two living rooms on separate levels, a design kitchen, bathrooms with a view, gym, outdoor sauna, heated infinity pool and a private padel court, all on a 5,000 m² estate 20 minutes from Athens airport.</p>
+      <p class="muted small">Two living rooms on separate levels, a design kitchen, bathrooms with a view, gym, outdoor sauna, an infinity pool that can be heated on request when arranged in advance, and a private padel court, all on a 5,000 m² estate 20 minutes from Athens airport.</p>
     </div>
     <div class="gal" id="gal"></div>
   </section>
@@ -846,7 +846,7 @@ function openSheet(id){
 function closeSheet(){ document.getElementById("sheetHost").innerHTML=""; }
 
 /* ---------------- gallery ---------------- */
-const GAL=[["pool","Heated infinity pool at dusk"],["living","Living room with fireplace"],["living2","Lounge"],["dining","Dining and living room, opening to the pool terrace"],["kitchen2","Design kitchen"],["bath","Bathtub with a view"],["bath2","En-suite bathroom"],["attic1","Attic loft, Loft I"],["gym","Gym"],["sauna","Outdoor barrel sauna"],["aerial","The estate from above"],["bath_lower","Shared bathroom, lower level"]];
+const GAL=[["pool","Infinity pool at dusk"],["living","Living room with fireplace"],["living2","Lounge"],["dining","Dining and living room, opening to the pool terrace"],["kitchen2","Design kitchen"],["bath","Bathtub with a view"],["bath2","En-suite bathroom"],["attic1","Attic loft, Loft I"],["gym","Gym"],["sauna","Outdoor barrel sauna"],["aerial","The estate from above"],["bath_lower","Shared bathroom, lower level"]];
 document.getElementById("gal").innerHTML=GAL.map(([k,c])=>'<figure><img src="'+IMG[k]+'" alt="'+esc(c)+'" loading="lazy"><figcaption>'+esc(c)+'</figcaption></figure>').join("");
 
 /* ---------------- boot ---------------- */
