@@ -10,7 +10,7 @@ const LASTMOD: Record<string, string> = {
   "/villas-near-athens-airport": "2026-11-17",
   "/large-family-villa-greece": "2026-12-02",
   "/porto-rafti-vs-mykonos-vs-santorini": "2026-11-17",
-  "/corporate-retreats": "2026-12-02",
+  "/corporate-retreats": "2026-12-10",
   "/porto-rafti": "2026-12-02",
   "/plan-a-group-stay": "2026-12-02",
   "/wellness-retreat-villa-greece": "2026-12-02",
