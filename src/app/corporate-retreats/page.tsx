@@ -157,7 +157,7 @@ const stats = [
 ];
 
 const spaces = [
-  { icon: Sofa, title: "Two living rooms", text: "On separate levels. A plenary in one, a breakout in the other." },
+  { icon: Sofa, title: "Two living rooms", text: "On separate levels, used as meeting rooms: a plenary in one, a breakout in the other." },
   { icon: MonitorPlay, title: "Attic workshop floor", text: "Wide, wooden, with a large screen and blackout curtains for daytime presentations." },
   { icon: Wifi, title: "Starlink internet", text: "Fast, stable Starlink internet, WiFi and air conditioning throughout the house, and a dedicated work area." },
   { icon: UtensilsCrossed, title: "One table for everyone", text: "A dining table for the whole team and a kitchen built for a private chef." },
@@ -422,7 +422,7 @@ export default function Page() {
           </div>
           <div>
             <span className="text-xs font-semibold uppercase tracking-[0.2em]" style={{ color: SAGE }}>One house. Not a conference hotel.</span>
-            <h2 className="mt-3 text-3xl md:text-4xl" style={{ fontFamily: "var(--font-serif), serif" }}>Dedicated working spaces for company offsites.</h2>
+            <h2 className="mt-3 text-3xl md:text-4xl" style={{ fontFamily: "var(--font-serif), serif" }}>Meeting rooms and working spaces for company offsites.</h2>
             <div className="mt-8 grid gap-4 sm:grid-cols-2">
               {spaces.map(({ icon: Icon, title, text }) => (
                 <div key={title} className="rounded-xl bg-white p-5 shadow-sm" style={{ border: "1px solid rgba(26,35,50,0.06)" }}>
