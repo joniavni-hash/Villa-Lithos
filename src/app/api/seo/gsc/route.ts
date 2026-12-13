@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { agentAuthorized, gscConfigured, gscQuery, gscSites, GSC_ALLOWED_SITES, GSC_DEFAULT_SITE, type GscFilter } from "../../../lib/seo-agent";
+import { agentReadAuthorized, gscConfigured, gscQuery, gscSites, GSC_ALLOWED_SITES, GSC_DEFAULT_SITE, type GscFilter } from "../../../lib/seo-agent";
 
 // Search Console data for the daily SEO agent, read live from Google.
 // Replaces the Lovable/Supabase sync tables (gsc_daily, gsc_page_daily,
@@ -10,7 +10,8 @@ import { agentAuthorized, gscConfigured, gscQuery, gscSites, GSC_ALLOWED_SITES, 
 // GET /api/seo/gsc?start=YYYY-MM-DD&end=YYYY-MM-DD&dimensions=date|query|page|date,query|query,page|...
 //     [&site=sc-domain:villalithos.com] [&queryContains=..] [&pageContains=..] [&dataState=final|all]
 // Rows: {keys:[...in dimension order], clicks, impressions, ctr, position}. Pages
-// through Google's 25,000-row limit on its own. Always "Authorization: Bearer SEO_AGENT_TOKEN".
+// through Google's 25,000-row limit on its own. Always "Authorization: Bearer <token>",
+// where the token is SEO_AGENT_TOKEN or the read-only SEO_AGENT_READ_TOKEN.
 
 export const dynamic = "force-dynamic";
 
@@ -18,7 +19,7 @@ const DIMENSIONS = new Set(["date", "query", "page", "country", "device", "searc
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 
 export async function GET(req: Request) {
-  if (!agentAuthorized(req)) return NextResponse.json({ error: "unauthorized" }, { status: 401 });
+  if (!agentReadAuthorized(req)) return NextResponse.json({ error: "unauthorized" }, { status: 401 });
   const params = new URL(req.url).searchParams;
   const op = params.get("op");
 
