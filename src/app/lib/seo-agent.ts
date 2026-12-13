@@ -1,11 +1,16 @@
-import { createSign, timingSafeEqual } from "node:crypto";
+import { createHash, createSign, timingSafeEqual } from "node:crypto";
 
 // Shared helpers for the /api/seo/* routes that the daily SEO agent (Cowork
 // scheduled task "Villa Lithos SEO daily") calls instead of the former Lovable
 // Supabase database (retired November 2026).
 //
-// Auth: every /api/seo/* request carries "Authorization: Bearer <SEO_AGENT_TOKEN>".
-// The token is a Vercel environment variable known only to the owner and the agent.
+// Auth: every /api/seo/* request carries "Authorization: Bearer <token>".
+// Two tokens, each a Vercel environment variable:
+//   SEO_AGENT_TOKEN       main token: every /api/seo/* method, reads and writes.
+//   SEO_AGENT_READ_TOKEN  optional read-only token: GET on /api/seo/gsc and
+//                         /api/seo/leads only. It cannot write (POST) and no other
+//                         route accepts it. Remove or rotate it on its own to
+//                         revoke it, without touching SEO_AGENT_TOKEN.
 //
 // Search Console: read directly through the Search Console API with a Google
 // service account (GSC_SERVICE_ACCOUNT_JSON = the key file's JSON, one line).
@@ -20,6 +25,27 @@ export function agentAuthorized(req: Request): boolean {
   const a = Buffer.from(expected);
   const b = Buffer.from(given);
   return a.length === b.length && timingSafeEqual(a, b);
+}
+
+function bearer(req: Request): string {
+  const header = req.headers.get("authorization") || "";
+  return header.startsWith("Bearer ") ? header.slice(7).trim() : "";
+}
+
+// Constant-time compare that also hides the expected token's length: both sides
+// are hashed to 32 bytes before timingSafeEqual.
+function tokenMatches(expected: string, given: string): boolean {
+  if (!expected || !given) return false;
+  const a = createHash("sha256").update(expected).digest();
+  const b = createHash("sha256").update(given).digest();
+  return timingSafeEqual(a, b);
+}
+
+// For read-only (GET) handlers: the main token or the read-only token.
+// Write handlers keep using agentAuthorized, so the read-only token never writes.
+export function agentReadAuthorized(req: Request): boolean {
+  if (agentAuthorized(req)) return true;
+  return tokenMatches(process.env.SEO_AGENT_READ_TOKEN || "", bearer(req));
 }
 
 export const GSC_DEFAULT_SITE = process.env.GSC_SITE_URL || "sc-domain:villalithos.com";
