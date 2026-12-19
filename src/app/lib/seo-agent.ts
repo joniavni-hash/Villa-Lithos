@@ -1,11 +1,13 @@
 import { createHash, createSign, timingSafeEqual } from "node:crypto";
+import { collectorAuthorized } from "./seo-oidc";
 
 // Shared helpers for the /api/seo/* routes that the daily SEO agent (Cowork
 // scheduled task "Villa Lithos SEO daily") calls instead of the former Lovable
 // Supabase database (retired November 2026).
 //
 // Auth: every /api/seo/* request carries "Authorization: Bearer <token>".
-// Two tokens, each a Vercel environment variable:
+// The private snapshot workflow uses GitHub OIDC on GET only. Other API
+// clients can still use the existing Vercel credentials:
 //   SEO_AGENT_TOKEN       main token: every /api/seo/* method, reads and writes.
 //   SEO_AGENT_READ_TOKEN  optional read-only token: GET on /api/seo/gsc and
 //                         /api/seo/leads only. It cannot write (POST) and no other
@@ -41,11 +43,16 @@ function tokenMatches(expected: string, given: string): boolean {
   return timingSafeEqual(a, b);
 }
 
-// For read-only (GET) handlers: the main token or the read-only token.
-// Write handlers keep using agentAuthorized, so the read-only token never writes.
-export function agentReadAuthorized(req: Request): boolean {
+// The POST handler continues to use only agentAuthorized.
+export async function agentReadAuthorized(req: Request): Promise<boolean> {
+  if (req.method !== "GET") return false;
   if (agentAuthorized(req)) return true;
-  return tokenMatches(process.env.SEO_AGENT_READ_TOKEN || "", bearer(req));
+  const given = bearer(req);
+  if (tokenMatches(process.env.SEO_AGENT_READ_TOKEN || "", given)) return true;
+  const url = new URL(req.url);
+  if (url.origin !== "https://www.villalithos.com" ||
+      (url.pathname !== "/api/seo/gsc" && url.pathname !== "/api/seo/leads")) return false;
+  return collectorAuthorized(given);
 }
 
 export const GSC_DEFAULT_SITE = process.env.GSC_SITE_URL || "sc-domain:villalithos.com";

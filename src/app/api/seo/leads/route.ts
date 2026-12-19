@@ -10,7 +10,7 @@ import { agentAuthorized, agentReadAuthorized } from "../../../lib/seo-agent";
 //      and, for rows written from 22.11.2026: source, ref_host, utm_source, utm_medium, utm_campaign, landing}
 // POST /api/seo/leads  {rows:[{created_at, channel, block, page, country, device}]}
 //      one-time import of historical rows (each becomes a blob dated by created_at)
-// GET: "Authorization: Bearer <token>" with SEO_AGENT_TOKEN or the read-only SEO_AGENT_READ_TOKEN.
+// GET: a verified collector OIDC token or a configured API credential.
 // POST: SEO_AGENT_TOKEN only; the read-only token gets 401.
 
 export const dynamic = "force-dynamic";
@@ -35,7 +35,7 @@ export type LeadRow = {
 };
 
 export async function GET(req: Request) {
-  if (!agentReadAuthorized(req)) return NextResponse.json({ error: "unauthorized" }, { status: 401 });
+  if (!(await agentReadAuthorized(req))) return NextResponse.json({ error: "unauthorized" }, { status: 401 });
   if (!process.env.BLOB_READ_WRITE_TOKEN) {
     return NextResponse.json({ error: "BLOB_READ_WRITE_TOKEN is not set: connect a Blob store to the Vercel project" }, { status: 503 });
   }

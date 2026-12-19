@@ -11,7 +11,7 @@ import { agentReadAuthorized, gscConfigured, gscQuery, gscSites, GSC_ALLOWED_SIT
 //     [&site=sc-domain:villalithos.com] [&queryContains=..] [&pageContains=..] [&dataState=final|all]
 // Rows: {keys:[...in dimension order], clicks, impressions, ctr, position}. Pages
 // through Google's 25,000-row limit on its own. Always "Authorization: Bearer <token>",
-// where the token is SEO_AGENT_TOKEN or the read-only SEO_AGENT_READ_TOKEN.
+// with the private collector OIDC token or a configured API credential.
 
 export const dynamic = "force-dynamic";
 
@@ -19,7 +19,7 @@ const DIMENSIONS = new Set(["date", "query", "page", "country", "device", "searc
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 
 export async function GET(req: Request) {
-  if (!agentReadAuthorized(req)) return NextResponse.json({ error: "unauthorized" }, { status: 401 });
+  if (!(await agentReadAuthorized(req))) return NextResponse.json({ error: "unauthorized" }, { status: 401 });
   const params = new URL(req.url).searchParams;
   const op = params.get("op");
 
