@@ -8,7 +8,7 @@ const H1 = "Large Villas in Greece for Groups: Up to 22 Guests, 9 Bedrooms, 20 M
 const DESC = "Large villas in Greece for groups of up to 22 guests: a practical comparison of the 18-to-22 capacity tier by region, and Villa Lithos, a privately owned 9-bedroom estate 20 minutes from Athens airport, for families, celebrations and corporate offsites.";
 const URL = "https://www.villalithos.com/large-family-villa-greece";
 const PUBLISHED = "2026-05-11";
-const MODIFIED = "2026-11-12";
+const MODIFIED = "2026-12-22";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -64,6 +64,17 @@ const FAQ = [
   },
 ];
 
+// How each group size sleeps at the villa. Every row is derived from the ROOMS
+// and SPLITS data on /plan-a-group-stay; nothing here is new information.
+const GROUP_SIZES = [
+  { guests: "10", rooms: "Five bedrooms, two per room", detail: "Every room can be one of the five en-suite bedrooms." },
+  { guests: "12", rooms: "Six bedrooms, two per room", detail: "Every room has its own bathroom: the five en suites, plus Bedroom IV with its private bathroom next door." },
+  { guests: "14", rooms: "Seven bedrooms, two per room", detail: "As for 12, plus the separate apartment, which has its own entrance, kitchen and bathroom." },
+  { guests: "16", rooms: "Eight bedrooms, two per room", detail: "As for 14, plus Bedroom A or B on the lower level." },
+  { guests: "18", rooms: "All nine bedrooms, two per room", detail: "Bedrooms A and B share a bathroom. Nobody sleeps on a mattress." },
+  { guests: "20 to 22", rooms: "All nine bedrooms, plus the attic lofts or the apartment lounge", detail: "Two to four people sleep on the loft floor mattresses or the temporary lounge beds, which suits groups that include children." },
+];
+
 const faqJsonLd = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
@@ -117,7 +128,7 @@ export default function Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
       <h1 style={s.h1}>{H1}</h1>
-      <span style={s.meta}>Last updated: November 2026 · 10 minute read · Villa Lithos Porto Rafti</span>
+      <span style={s.meta}>Last updated: December 2026 · 10 minute read · Villa Lithos Porto Rafti</span>
 
       <p style={s.intro}>
         Large villas in Greece that host 18 to 22 guests under one roof are uncommon. Most of the stock is concentrated on Mykonos and Santorini, with a smaller cluster on the Athens Riviera and an emerging set of properties in East Attica. This page is a practical map of the category for any group of that size, a multi-generational family, a group of friends, a milestone celebration or a corporate offsite, with capacity, location and price-band detail by region, and the facts about Villa Lithos, a privately owned nine-bedroom estate for up to 22 guests, 20 minutes from Athens airport.
@@ -131,6 +142,24 @@ export default function Page() {
         secondaryHref="/plan-a-group-stay"
         secondaryLabel="Rooms, beds and a sample schedule"
       />
+
+      <h2 id="group-size" style={s.h2}>Villas in Greece for 10, 12, 14 or 20 Guests: How Each Group Size Sleeps at Villa Lithos</h2>
+      <p style={s.p}>
+        A villa listed for 22 can still be the right house for 10 or 12, because a smaller group gets more bathrooms and more privacy from the same rooms. This is how the nine bedrooms work out by group size, assuming two people per room. The estate is used by one group at a time, whatever its size.
+      </p>
+      <table style={s.table}>
+        <thead>
+          <tr><th style={s.th}>Guests</th><th style={s.th}>Rooms used</th><th style={s.th}>What it means</th></tr>
+        </thead>
+        <tbody>
+          {GROUP_SIZES.map((g) => (
+            <tr key={g.guests}><td style={s.td}>{g.guests}</td><td style={s.td}>{g.rooms}</td><td style={s.td}>{g.detail}</td></tr>
+          ))}
+        </tbody>
+      </table>
+      <p style={s.p}>
+        If everyone needs a private room, the house suits eight to nine people, one per bedroom. The bed and bathroom of every room are listed on the <Link href="/plan-a-group-stay" style={{ color: "#7a8c6e" }}>group-stay planning page</Link>.
+      </p>
 
       <h2 style={s.h2}>What Counts as a "Large Family Villa"</h2>
       <p style={s.p}>
@@ -261,7 +290,7 @@ export default function Page() {
         <PageCta path="/large-family-villa-greece" style={s.cta} />
       </div>
 
-      <p style={s.updated}>Last updated: 12 November 2026. Sources: <a href="https://www.thethinkingtraveller.com/greece" target="_blank" rel="nofollow noopener">The Thinking Traveller Greece</a>, <a href="https://www.oliverstravels.com/greece/" target="_blank" rel="nofollow noopener">Oliver&apos;s Travels Greece</a>, <a href="https://www.welcomebeyond.com/rentals/villa-rentals/greece" target="_blank" rel="nofollow noopener">Welcome Beyond Greece</a>, <a href="https://www.architizer.com/" target="_blank" rel="nofollow noopener">Architizer</a>, public listings on Booking.com and Airbnb.</p>
+      <p style={s.updated}>Last updated: 22 December 2026. Sources: <a href="https://www.thethinkingtraveller.com/greece" target="_blank" rel="nofollow noopener">The Thinking Traveller Greece</a>, <a href="https://www.oliverstravels.com/greece/" target="_blank" rel="nofollow noopener">Oliver&apos;s Travels Greece</a>, <a href="https://www.welcomebeyond.com/rentals/villa-rentals/greece" target="_blank" rel="nofollow noopener">Welcome Beyond Greece</a>, <a href="https://www.architizer.com/" target="_blank" rel="nofollow noopener">Architizer</a>, public listings on Booking.com and Airbnb.</p>
 
       <Link href="/" style={s.back}>&larr; Back to Villa Lithos home</Link>
     </article>
