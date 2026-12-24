@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Villa Lithos | Luxury Villa in Porto Rafti, Greece",
-  description: "Book a private luxury villa with pool and sea views in Porto Rafti, Greece. Perfect for families. Summer 2026 availability open.",
+  description: "Book a private luxury villa with pool and sea views in Porto Rafti, Greece. Perfect for families. Inquire about your dates.",
 };
 
 export default function WelcomePage() {
@@ -42,7 +42,7 @@ export default function WelcomePage() {
       <section style={s.hero}>
         <div style={s.heroOverlay} />
         <div style={s.heroContent}>
-          <span style={s.badge}>Summer 2026 Now Booking</span>
+          <span style={s.badge}>Exclusive Private Use</span>
           <h1 style={s.h1}>Your Private Luxury Villa in Greece</h1>
           <p style={s.subtitle}>Villa Lithos in Porto Rafti: a stunning private retreat with pool, sea views, and space for the whole family, just 30 minutes from Athens.</p>
           <Link href="/#inquiry" style={s.cta}>Check Availability</Link>
@@ -90,7 +90,7 @@ export default function WelcomePage() {
       {/* Final CTA */}
       <section style={s.finalCta}>
         <h2 style={s.finalTitle}>Ready to Book Your Greek Getaway?</h2>
-        <p style={s.finalText}>Summer 2026 dates are filling up. Send us an inquiry and we will get back to you within 24 hours.</p>
+        <p style={s.finalText}>Tell us your dates and group size. Send us an inquiry and we will get back to you within 24 hours.</p>
         <Link href="/#inquiry" style={s.cta}>Inquire Now</Link>
       </section>
 
