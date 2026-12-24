@@ -5,7 +5,7 @@ import PageCta from "@/components/PageCta";
 
 export const metadata: Metadata = {
     title: { absolute: "Best Things to Do Near Athens with Kids: Summer 2026 Guide" },
-  description: "From ancient ruins to island day trips and hidden beaches, discover the best family-friendly activities near Athens for summer 2026. Porto Rafti is your perfect base.",
+  description: "From ancient ruins to island day trips and hidden beaches, discover the best family-friendly activities near Athens in summer. Porto Rafti is your perfect base.",
   keywords: ["things to do near athens with kids","athens family activities summer","day trips from athens families","cape sounion with children","schinias beach families","attica zoo park","porto rafti activities","brauron archaeological site","family holidays near athens 2026","athens riviera kids activities","island hopping from rafina","greek cooking class family","summer activities attica greece"],
   openGraph: { type: "article", title: "Best Things to Do Near Athens with Kids: Summer 2026 Guide", description: "The ultimate family activity guide for the Athens Riviera and Attica region." },
   alternates: { canonical: "https://www.villalithos.com/articles/things-to-do-near-athens-with-kids" },
@@ -72,7 +72,7 @@ export default function Article() {
 
       <div style={s.ctaBox}>
           <h2 style={s.ctaHeading}>Planning a Family Trip Near Athens?</h2>
-          <p style={s.ctaText}>Villa Lithos is the perfect base for exploring Porto Rafti and the Athens Riviera with kids. Inquire about summer 2026 availability.</p>
+          <p style={s.ctaText}>Villa Lithos is the perfect base for exploring Porto Rafti and the Athens Riviera with kids. Inquire about availability for your dates.</p>
           <PageCta path="/articles/things-to-do-near-athens-with-kids" style={s.cta} />
         </div>
         <Link href="/articles" style={s.back}>&larr; Back to Articles</Link>
