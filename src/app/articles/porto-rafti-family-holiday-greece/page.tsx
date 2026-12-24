@@ -4,7 +4,7 @@ import PageCta from "@/components/PageCta";
 
 export const metadata: Metadata = {
     title: { absolute: "Porto Rafti Family Holiday: Why This Hidden Gem Beats the Greek Islands" },
-  description: "Skip the crowded islands. Porto Rafti near Athens offers stunning beaches, ancient sites, and easy access to everything families love about Greece. Plan your 2026 summer holiday.",
+  description: "Skip the crowded islands. Porto Rafti near Athens offers stunning beaches, ancient sites, and easy access to everything families love about Greece. Plan your summer holiday.",
   keywords: ["porto rafti family holiday","porto rafti greece summer","family beach holiday near athens","porto rafti vs greek islands","best family destination athens riviera","porto rafti beaches kids","summer holiday attica greece 2026","porto rafti accommodation families","athens coast family vacation","alternative to greek islands families","porto rafti travel guide","family friendly greece mainland"],
   openGraph: { type: "article", title: "Porto Rafti Family Holiday: Why This Hidden Gem Beats the Greek Islands", description: "Discover why Porto Rafti is the smartest family holiday choice near Athens." },
   alternates: { canonical: "https://www.villalithos.com/articles/porto-rafti-family-holiday-greece" },
@@ -66,7 +66,7 @@ export default function Article() {
 
       <div style={s.ctaBox}>
             <h2 style={s.ctaHeading}>Ready to Experience Porto Rafti?</h2>
-            <p style={s.ctaText}>Villa Lithos offers a luxurious family retreat just 20 minutes from Athens International Airport. Reach out to check availability for summer 2026.</p>
+            <p style={s.ctaText}>Villa Lithos offers a luxurious family retreat just 20 minutes from Athens International Airport. Reach out to check availability for your dates.</p>
             <PageCta path="/articles/porto-rafti-family-holiday-greece" style={s.cta} />
           </div>
           <Link href="/articles" style={s.back}>&larr; Back to Articles</Link>
