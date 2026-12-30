@@ -107,7 +107,7 @@ const articles = [
   {
     slug: "villa-lithos-summer-2026-availability",
     title: "Book Villa Lithos for Summer 2026: Available Weeks and What You Need to Know",
-    excerpt: "Summer 2026 is filling fast. Find out which weeks are still available at Villa Lithos and why the families who book early always get the best dates.",
+    excerpt: "Written for summer 2026 and kept for reference. For current availability at Villa Lithos, send us your dates.",
     date: "2026-03-02",
     readTime: "6 min read",
     category: "Booking Guide",
@@ -139,7 +139,7 @@ const articles = [
   {
     slug: "things-to-do-near-athens-with-kids",
     title: "Best Things to Do Near Athens with Kids: Summer 2026 Guide",
-    excerpt: "From ancient ruins to island day trips and hidden beaches, discover the best family-friendly activities near Athens for summer 2026.",
+    excerpt: "From ancient ruins to island day trips and hidden beaches, discover the best family-friendly activities near Athens in summer.",
     date: "2026-02-24",
     readTime: "8 min read",
     category: "Family Travel",

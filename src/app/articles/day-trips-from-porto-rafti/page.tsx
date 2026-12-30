@@ -191,7 +191,7 @@ export default function Page() {
 
       <div style={s.ctaBox}>
         <h2 style={s.ctaHeading}>A Base for the Definitive Greek Week</h2>
-        <p style={s.ctaText}>Villa Lithos Porto Rafti is the only large luxury villa in Attica within 60 minutes of the Acropolis, Sounion, Marathon, Brauron, and Rafina ferries. Inquire for summer 2026.</p>
+        <p style={s.ctaText}>Villa Lithos Porto Rafti is the only large luxury villa in Attica within 60 minutes of the Acropolis, Sounion, Marathon, Brauron, and Rafina ferries. Inquire about your dates.</p>
         <PageCta path="/articles/day-trips-from-porto-rafti" style={s.cta} />
       </div>
 
