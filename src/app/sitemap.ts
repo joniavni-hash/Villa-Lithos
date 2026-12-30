@@ -8,7 +8,7 @@ const LASTMOD: Record<string, string> = {
   "/": "2026-12-02",
   "/luxury-villa-porto-rafti": "2026-12-02",
   "/villas-near-athens-airport": "2026-11-17",
-  "/large-family-villa-greece": "2026-12-02",
+  "/large-family-villa-greece": "2026-12-22",
   "/porto-rafti-vs-mykonos-vs-santorini": "2026-11-17",
   "/corporate-retreats": "2026-12-10",
   "/porto-rafti": "2026-12-02",
