@@ -4,29 +4,29 @@ import PageCta from "@/components/PageCta";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Book Villa Lithos for Summer 2026: Available Weeks and What You Need to Know",
+    absolute: "How to Book Villa Lithos: Best Weeks, What a Stay Includes and How to Check Dates",
   },
   description:
-    "Planning a Greece summer holiday in 2026? Villa Lithos in Porto Rafti still has select weeks available. Private pool, sea views, and 20 minutes from Athens Airport. Book before your dates are gone.",
+    "How booking Villa Lithos in Porto Rafti works: which weeks suit which groups, what a whole-villa stay includes, and how to check your dates. 20 minutes from Athens Airport.",
   keywords: [
-    "villa lithos summer 2026",
-    "book villa greece summer 2026",
-    "luxury villa porto rafti 2026",
+    "book villa lithos",
+    "book villa near athens",
+    "luxury villa porto rafti",
     "private villa athens riviera summer",
-    "greece family villa rental 2026",
+    "greece family villa rental",
     "porto rafti villa availability",
-    "summer 2026 greece family holiday",
-    "villa with pool near athens 2026",
-    "book greece villa early 2026",
-    "porto rafti accommodation 2026",
+    "greece family holiday villa",
+    "villa with pool near athens",
+    "best weeks for a greek villa holiday",
+    "porto rafti accommodation",
     "villa lithos booking",
     "athens coast villa rental summer",
   ],
   openGraph: {
     type: "article",
-    title: "Book Villa Lithos for Summer 2026: Available Weeks and What You Need to Know",
+    title: "How to Book Villa Lithos: Best Weeks, What a Stay Includes and How to Check Dates",
     description:
-      "Select summer 2026 weeks at Villa Lithos are still open. Private villa, private pool, sea views near Athens. Families who book early get the best dates.",
+      "Which weeks suit which groups, what a whole-villa stay includes, and how to check your dates at Villa Lithos in Porto Rafti.",
   },
   alternates: {
     canonical: "https://www.villalithos.com/articles/villa-lithos-summer-2026-availability",
@@ -36,8 +36,9 @@ export const metadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "Book Villa Lithos for Summer 2026: Available Weeks and What You Need to Know",
+  headline: "How to Book Villa Lithos: Best Weeks, What a Stay Includes and How to Check Dates",
   datePublished: "2026-03-02",
+  dateModified: "2026-12-31",
   author: { "@type": "Organization", name: "Villa Lithos" },
   url: "https://www.villalithos.com/articles/villa-lithos-summer-2026-availability",
 };
@@ -102,15 +103,15 @@ export default function Article() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <h1 style={s.h1}>Book Villa Lithos for Summer 2026: Available Weeks and What You Need to Know</h1>
-      <span style={s.date}>March 2026 | Booking Guide</span>
+      <h1 style={s.h1}>How to Book Villa Lithos: Best Weeks, What a Stay Includes and How to Check Dates</h1>
+      <span style={s.date}>Updated December 2026 | Booking Guide</span>
 
-      <p style={s.p}>Summer 2026 will not wait. Every year, the best weeks at private villas on the Athens Riviera fill quietly and quickly, weeks or even months before the high season begins. If you are considering a family holiday in Greece this summer and have been putting off the decision, this is the moment to stop deliberating and check what is still available at Villa Lithos in Porto Rafti.</p>
+      <p style={s.p}>This guide explains how a stay at Villa Lithos in Porto Rafti works: which weeks suit which groups, what is included when you take the whole villa, and how to check your dates. It does not list open weeks. For those, send us your dates and we will answer directly.</p>
 
       <h2 style={s.h2}>Why Families Book Villa Lithos Early</h2>
       <p style={s.p}>Villa Lithos is a private luxury villa perched above Porto Rafti Bay, with its own pool, sea views from every main room, and direct access to the water without crossing a busy road or navigating a crowded beach. It sleeps up to 22 guests across nine bedrooms and 8.5 bathrooms on a 5,000 m² private estate, which makes it well suited for a multi-generational family group, a corporate retreat, or two or three families travelling together. Because there is only one Villa Lithos, it cannot accommodate everyone who enquires. The families who plan ahead are the ones who secure the dates they want.</p>
 
-      <h2 style={s.h2}>The Summer 2026 Window Is Narrowing</h2>
+      <h2 style={s.h2}>Which Weeks to Choose</h2>
       <p style={s.p}>July and August are consistently the most requested months, and availability in those weeks tends to disappear soonest. June and September are increasingly popular with families who prefer fewer crowds, cooler temperatures, and better value. Per the <a href="https://www.hnms.gr/emy/en/" target="_blank" rel="nofollow noopener" style={{ color: "#7a8c6e" }}>Hellenic National Meteorological Service</a>, the sea is warm from June through early October. The beaches in Porto Rafti are significantly less crowded outside the peak Greek school holiday period, which per the <a href="https://www.minedu.gov.gr/" target="_blank" rel="nofollow noopener" style={{ color: "#7a8c6e" }}>Hellenic Ministry of Education</a> calendar runs from mid-July through late August. A week in late June or the first two weeks of September at Villa Lithos can offer the very best of a Greek summer with a fraction of the peak-season pressure.</p>
 
       <h2 style={s.h2}>What Your Week Includes</h2>
@@ -126,14 +127,14 @@ export default function Article() {
       <p style={s.p}>One week at Villa Lithos gives a family enough time to do more than lie by the pool, though lying by the pool with a view of the Aegean is not a bad way to spend an afternoon. The <a href="https://www.culture.gov.gr/en/" target="_blank" rel="nofollow noopener" style={{ color: "#7a8c6e" }}>Hellenic Ministry of Culture</a> lists multiple major archaeological sites within easy driving distance: the Temple of Poseidon at Cape Sounion, the ancient site of Brauron, the battlefield of Marathon, and central Athens with the Acropolis. The port of Rafina is 15 minutes away with daily ferries to the Cyclades if your family wants a day trip to an island. You can do all of this and still be back at the villa in time for dinner at home or at a taverna by the water.</p>
 
       <h2 style={s.h2}>How to Check Availability and Reserve Your Dates</h2>
-      <p style={s.p}>The simplest way to find out which weeks are still open for summer 2026 is to get in touch directly. We respond quickly to all enquiries and can confirm availability, answer questions about the villa and the area, and hold your preferred dates while you finalise travel arrangements. There is no obligation to commit immediately, but we cannot hold dates indefinitely, and the families who reach out first are the ones who end up with the summer they planned.</p>
+      <p style={s.p}>The simplest way to find out which weeks are open is to get in touch directly. We respond quickly to all enquiries and can confirm availability, answer questions about the villa and the area, and hold your preferred dates while you finalise travel arrangements. There is no obligation to commit immediately, but we cannot hold dates indefinitely, and the families who reach out first are the ones who end up with the summer they planned.</p>
 
-      <h2 style={s.h2}>One Villa. One Family at a Time.</h2>
-      <p style={s.p}>Villa Lithos does not operate like a hotel. There is no front desk, no rotation of strangers through communal spaces, and no compromises on privacy. When you book, you are booking the entire property for your family. That exclusivity is part of what makes a week here feel genuinely restorative rather than merely comfortable. Summer 2026 is closer than it seems. If Porto Rafti is where you want to spend it, the time to enquire is now.</p>
+      <h2 style={s.h2}>One Villa, One Group at a Time</h2>
+      <p style={s.p}>Villa Lithos does not operate like a hotel. There is no front desk, no rotation of strangers through communal spaces, and no compromises on privacy. When you book, you are booking the entire property for your group. That exclusivity is part of what makes a week here feel genuinely restorative rather than merely comfortable.</p>
 
       <div style={s.ctaBox}>
-          <h2 style={s.ctaHeading}>Book Villa Lithos for Summer 2026</h2>
-          <p style={s.ctaText}>Limited availability for peak summer dates. Secure your family getaway near Athens before the best weeks are taken.</p>
+          <h2 style={s.ctaHeading}>Check Your Dates at Villa Lithos</h2>
+          <p style={s.ctaText}>Send us your dates and group size, and the villa team will tell you what is open.</p>
           <PageCta path="/articles/villa-lithos-summer-2026-availability" style={s.cta} />
         </div>
         <Link href="/articles" style={s.back}>&larr; Back to Articles</Link>
@@ -146,7 +147,7 @@ export default function Article() {
         <li style={{ marginBottom: 8, fontSize: "1.05rem" }}><a href="https://en.wikipedia.org/wiki/Porto_Rafti" target="_blank" rel="nofollow noopener" style={{ color: "#7a8c6e" }}>Wikipedia: Porto Rafti</a>: Location reference</li>
       </ul>
 
-      <p style={{ fontSize: "0.86rem", color: "#888", marginTop: 36, paddingTop: 14, borderTop: "1px solid #e8e3d3" }}>Last updated: 26 May 2026. All external sources opened in a new tab with rel=&quot;nofollow noopener&quot;.</p>
+      <p style={{ fontSize: "0.86rem", color: "#888", marginTop: 36, paddingTop: 14, borderTop: "1px solid #e8e3d3" }}>Last updated: 31 December 2026. All external sources opened in a new tab with rel=&quot;nofollow noopener&quot;.</p>
 
     </article>
   );

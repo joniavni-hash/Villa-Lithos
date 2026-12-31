@@ -106,8 +106,8 @@ const articles = [
   },
   {
     slug: "villa-lithos-summer-2026-availability",
-    title: "Book Villa Lithos for Summer 2026: Available Weeks and What You Need to Know",
-    excerpt: "Written for summer 2026 and kept for reference. For current availability at Villa Lithos, send us your dates.",
+    title: "How to Book Villa Lithos: Best Weeks, What a Stay Includes and How to Check Dates",
+    excerpt: "Which weeks suit which groups, what a whole-villa stay includes, and how to check your dates.",
     date: "2026-03-02",
     readTime: "6 min read",
     category: "Booking Guide",
